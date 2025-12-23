@@ -1,0 +1,185 @@
+.divcontain{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.mydivname{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    flex: 0 0 30%;
+    box-sizing: border-box;
+    margin: 1%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease-in-out;
+    margin-bottom: 50px;
+}
+.mydivname:hover{
+    transform: translateY(-5px);
+}
+@media (max-width: 700px){
+.mydivname{
+    flex: 0 0 100%;
+}
+}
+.divcontain img{
+    margin-top: 50px;
+    margin-left: 10px;
+    margin-bottom: 50px;
+    width: 450px;
+    height:250px;
+}
+.hero h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.hero p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.hero .ctabut{
+    background-color: orangered;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+}
+.hero .ctabut:hover{
+     background-color: rgb(228, 75, 19);
+}
+.headcontain{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+footer{
+    text-align: center;
+}
+.hero{
+    background:url('C:/Users/USER/Videos/work.jpg')no-repeat center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    position: relative;
+}
+.hero::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.herocon{
+    max-width: 800px;
+    margin: auto;
+    z-index: 1;
+    position: relative;
+}
+.divcontain{
+   background-color: rgb(223, 217, 217);
+}
+.aboutus h2{
+    padding-top: 80px;
+    font-size: 40px;
+    
+}
+.aboutus{
+    flex: 1 1 48%;
+    box-sizing: border-box;
+    margin: 1%;
+}
+@media(max-width: 768px) {
+    .aboutus{
+        flex: 0 0 100%;
+        text-align: center;
+    }
+    .aboutus img{
+        max-width: 100%;
+        height: auto;
+    }
+}
+p{
+    font-size: 14px;
+    font-family:montserrat;
+    font-weight:200;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+.headcontain{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:20px;
+    background-color:rgb(223, 217, 217);
+    box-shadow: 0 2px 4px black;
+}
+.ctabut{
+  background-color: orangered;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.contactform form input,
+.contactform form textarea{
+    border: .5px solid black;
+    background-color: transparent;
+    padding: 8px;
+    padding-right: 200px;
+    margin-bottom: 15px;
+    outline: none;
+    resize: none;
+    color: black;
+}
+.contactform form{
+        flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+.contactform form text{
+        flex: 3;
+    margin-top: 20px;
+}
+
+.contactform button{
+    font-size: 16px;
+    color: black;
+    background-color: rgb(223, 217, 217);
+    border: .8px solid black;
+    height: 50px;
+    cursor: pointer;
+    transition: .1s;
+}
+.contactform{
+      padding: 0 50px;
+    margin-bottom: 100px;
+}
+.contactform button:hover{
+        filter: brightness(.9);
+}
+@media (max-width: 768px){
+    .contactinfo,
+    .contactform{
+        flex: 0 0 100%;
+        text-align: center;
+    }
+    .contactform form{
+        text-align: left;
+    }
+}
